@@ -1,0 +1,58 @@
+:root {
+    --brand: #155eef;
+    --brand-dark: #123b83;
+    --page-bg: #f4f7fb;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--page-bg);
+    color: #182230;
+}
+
+.app-navbar {
+    background: var(--brand-dark);
+}
+
+.login-page {
+    background: linear-gradient(135deg, #eef4ff 0%, #f7f9fc 55%, #e8f1ff 100%);
+}
+
+.login-card {
+    max-width: 460px;
+    border-radius: 18px;
+}
+
+.brand-mark {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    color: #fff;
+    background: var(--brand);
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.metric-card {
+    border-radius: 14px;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.form-control {
+    border-radius: 10px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+@media (max-width: 575.98px) {
+    .navbar-brand {
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#123b83"/>
+  <path d="M100 190 256 112l156 78-156 78z" fill="#fff"/>
+  <path d="M156 232v92c52 39 148 39 200 0v-92l-100 50z" fill="#dbeafe"/>
+  <path d="M412 190v125" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="412" cy="335" r="18" fill="#fbbf24"/>
+  <text x="256" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="62" font-weight="700" fill="#fff">SP</text>
+</svg>
